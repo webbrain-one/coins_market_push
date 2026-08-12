@@ -1,3 +1,5 @@
+
+
 # coins_market_push  
 [![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://wechaty.js.org)
 [![Wechaty Contributor Program](https://img.shields.io/badge/Wechaty-Contributor%20Program-green.svg)](https://wechaty.js.org/docs/contributor-program)
@@ -19,7 +21,7 @@
 
 * 从网站获取数字货币行情，包括现价、涨跌幅、换手率等
 * 将数字货币行情推送到手机提醒
-* 当机器人在群里被@后，根据@内容，回复相应数字货币的行情
+* 当机器人在群里被 @Robot 后，根据输入内容，回复相应数字货币的行情
 
 ## 使用方法
 
